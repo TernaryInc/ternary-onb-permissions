@@ -24,3 +24,9 @@ variable "create_billing_export" {
   description = "Leave as true to create billing exports compliant with Ternary onboarding requirements."
   default     = true
 }
+
+variable "grant_microsoft_365_copilot_license_read" {
+  type        = bool
+  description = "Set to true to also grant the Ternary app the Microsoft Graph permissions that read who holds your Microsoft 365 Copilot licenses (User.Read.All, LicenseAssignment.Read.All), which Ternary uses to split their cost per holder. See ../m365-copilot."
+  default     = false
+}
