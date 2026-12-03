@@ -28,6 +28,10 @@ Use the terraform module in `azure/terraform` to automatically deploy Azure
 permissions to your Azure environment. You only need the client certificate PEM
 downloaded from your Admin page.
 
+To split Microsoft 365 Copilot license cost per license holder, also grant the
+Microsoft Graph read permissions with `azure/m365-copilot` (or set
+`grant_microsoft_365_copilot_license_read = true` on the module above).
+
 ## License
 
        Copyright 2025 Ternary, Inc.

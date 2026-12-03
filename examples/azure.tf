@@ -6,6 +6,9 @@ module "ternary" {
   enhanced_access_scopes = [
     "/providers/Microsoft.Management/managementGroups/MY-ROOT-MANAGEMENT-GROUP-GUID"
   ]
+
+  # Optional: also read who holds your Microsoft 365 Copilot licenses through Microsoft Graph.
+  grant_microsoft_365_copilot_license_read = false
 }
 
 output "ternary_directory_id" { value = module.ternary.directory_id }
